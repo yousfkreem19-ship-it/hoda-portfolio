@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background: #f3efff;
+    color: #333;
+    line-height: 1.9;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+    max-width: 1100px;
+}
+
+.header {
+    background: linear-gradient(135deg, #8d79d9, #6f5bc8);
+    color: #fff;
+    padding: 50px 0;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.18);
+}
+
+.header h1 {
+    font-size: 40px;
+    letter-spacing: 1px;
+}
+
+.job-title {
+    font-size: 20px;
+    margin-top: 8px;
+}
+
+.contact {
+    margin-top: 6px;
+    opacity: 0.9;
+}
+
+.section {
+    padding: 55px 0;
+}
+
+.title {
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #5e43bc;
+    font-weight: 700;
+}
+
+.text {
+    font-size: 19px;
+    color: #444;
+    line-height: 2;
+}
+
+.card {
+    background: #fff;
+    padding: 28px;
+    margin-bottom: 22px;
+    border-radius: 14px;
+
+    /* 3D EFFECT */
+    box-shadow:
+        0 8px 16px rgba(0,0,0,0.12),
+        0 3px 6px rgba(0,0,0,0.10);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow:
+        0 12px 24px rgba(0,0,0,0.15),
+        0 4px 10px rgba(0,0,0,0.10);
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 18px;
+}
+
+.skill-box {
+    background: #e5ddff;
+    padding: 18px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 600;
+    color: #4b35a5;
+    box-shadow:
+        0 4px 10px rgba(0,0,0,0.10);
+}
+
+.links a {
+    display: block;
+    background: #d9d0ff;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 14px;
+    text-decoration: none;
+    text-align: center;
+    color: #4b35a5;
+    font-weight: 700;
+
+    box-shadow: 
+        0 4px 10px rgba(0,0,0,0.10);
+    transition: 0.3s;
+}
+
+.links a:hover {
+    background: #c4b7ff;
+    transform: translateY(-3px);
+}
+
+.footer {
+    background: #8d79d9;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    box-shadow: 0 -4px 12px rgba(0,0,0,0.12);
+}
